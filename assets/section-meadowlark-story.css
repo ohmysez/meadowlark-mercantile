@@ -1,0 +1,36 @@
+.meadowlark-story {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+.meadowlark-story__content {
+  max-width: 800px;
+  align-self: center;
+  padding: 0 20px;
+}
+
+.meadowlark-story--left {
+  text-align: left;
+}
+
+.meadowlark-story--right {
+  text-align: right;
+  flex-direction: row-reverse;
+}
+
+.meadowlark-story__heading {
+  margin-bottom: 20px;
+}
+
+.meadowlark-story__text {
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.meadowlark-story__image {
+  width: 200px;
+  display: block;
+}

@@ -1,0 +1,39 @@
+.meadowlark-featured-collection {
+  padding: 20px 20px 40px;
+}
+
+.meadowlark-featured-collection__heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.meadowlark-featured-collection__container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.meadowlark-featured-collection__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.meadowlark-featured-collection__button {
+  display: flex;
+  width: fit-content;
+  margin: 40px auto 0;
+  align-items: center;
+  justify-content: center;
+}
+
+@media screen and (max-width: 990px) {
+  .meadowlark-featured-collection__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (max-width: 749px) {
+  .meadowlark-featured-collection__grid {
+    grid-template-columns: 1fr;
+  }
+}

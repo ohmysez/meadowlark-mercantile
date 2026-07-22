@@ -1,0 +1,75 @@
+{{ 'section-meadowlark-story.css' | asset_url | stylesheet_tag }}
+
+<section class="meadowlark-story {%if section.settings.image != blank %} meadowlark-story--{{ section.settings.image_placement}} {% endif %}">
+    {% if section.settings.image != blank %}
+            <div class="meadowlark-story__image">
+                <img
+                    src="{{ section.settings.image | image_url: width: 200 }}"
+                    width="200"
+                    height="200"
+                    class="meadowlark-story__image"
+                    loading="lazy"
+                >   
+            </div>
+    {% endif %}
+    <div class="meadowlark-story__content">
+        <h2 class="meadowlark-story__heading">
+            {{ section.settings.heading }}
+        </h2>
+
+        <p class="meadowlark-story__text">
+            {{ section.settings.description }}
+        </p>
+
+    </div>
+</section>
+
+{% schema %}
+  {
+    "name": "Meadowlark Story",
+    "settings": [
+        {
+            "type": "header",
+            "content": "Meadowlark Story Settings"
+        },  
+        {
+        "type": "image_picker",
+        "id": "image",
+        "label": "Story Image"
+        },
+        {
+            "type": "select",
+            "id": "image_placement",
+            "label": "Image Placement",
+            "options": [
+                {
+                    "value": "left",
+                    "label": "Left"
+                },
+                {
+                    "value": "right",
+                    "label": "Right"
+                }
+            ],
+            "default": "left"
+        },
+        {
+            "type": "text",
+            "id": "heading",
+            "label": "Heading",
+            "default": "Rooted in Craft, Inspired by the Midwest"
+        },
+        {
+            "type": "textarea",
+            "id": "description",
+            "label": "Description",
+            "default": "Meadowlark Mercantile brings together thoughtfully curated goods, artisan creations, and everyday essentials from makers who believe quality matters."
+        }
+    ],
+    "presets": [
+      {
+        "name": "Meadowlark Story"
+      }
+    ]
+  }
+{% endschema %}

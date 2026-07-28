@@ -1,29 +1,137 @@
 {{ 'section-meadowlark-artisan-profile.css' | asset_url | stylesheet_tag }}
 
-<section class="meadowlark-artisan-profile">
+<section class="meadowlark-artisan-profile color-{{ section.settings.color_scheme }}">
 
   <div class="page-width">
 
-    {% if metaobject.portrait != blank %}
-      {{
-        metaobject.portrait
-        | image_url: width: 400
-        | image_tag:
-          alt: metaobject.name,
-          loading: 'lazy'
-      }}
-    {% endif %}
+    <header class="meadowlark-artisan-profile__header">
 
-    <h1>
-      {{ metaobject.name }}
-    </h1>
+      <h1 class="meadowlark-artisan-profile__name">
+        {{ metaobject.name }}
+      </h1>
 
-    {% if metaobject.short_bio != blank %}
-      <p>
-        {{ metaobject.short_bio }}
-      </p>
-    {% endif %}
+      {% if metaobject.location != blank %}
+        <p class="meadowlark-artisan-profile__location">
+          {{ metaobject.location }}
+        </p>
+      {% endif %}
+
+    </header>
+
+
+    <div class="meadowlark-artisan-profile__content">
+
+      {% if metaobject.portrait != blank %}
+        <div class="meadowlark-artisan-profile__image">
+
+          {{
+            metaobject.portrait
+            | image_url: width: 600
+            | image_tag:
+              alt: metaobject.name,
+              loading: 'lazy'
+          }}
+
+        </div>
+      {% endif %}
+
+
+      {% if metaobject.story != blank %}
+        <div class="meadowlark-artisan-profile__story">
+
+          {{ metaobject.story | metafield_tag }}
+
+        </div>
+      {% endif %}
+
+    </div>
+
+
+    <div class="meadowlark-artisan-profile__fulfillment">
+
+      <h2>
+        How to Shop
+      </h2>
+
+
+      {% if metaobject.offers_shipping %}
+        <div class="meadowlark-artisan-profile__fulfillment-item">
+
+          <h3>
+            Shipping
+          </h3>
+
+          <p>
+            Available
+          </p>
+
+        </div>
+      {% endif %}
+
+
+
+      {% if metaobject.offers_pickup %}
+        <div class="meadowlark-artisan-profile__fulfillment-item">
+
+          <h3>
+            Pickup
+          </h3>
+
+
+          {% if metaobject.pickup_locations != blank %}
+            <ul>
+
+              {% for location in metaobject.pickup_locations.value %}
+                <li>
+                  {{ location }}
+                </li>
+              {% endfor %}
+
+            </ul>
+          {% endif %}
+
+        </div>
+      {% endif %}
+
+
+
+      {% if metaobject.fulfillment_notes != blank %}
+        <div class="meadowlark-artisan-profile__notes">
+
+          {{ metaobject.fulfillment_notes | metafield_tag }}
+
+        </div>
+      {% endif %}
+
+    </div>
+
+
+    {% comment %}
+      Future:
+      Artisan product collection snippet
+    {% endcomment %}
+
 
   </div>
 
 </section>
+
+
+{% schema %}
+{
+  "name": "Artisan Profile",
+  "settings": [
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "default": "scheme-1"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Artisan Profile"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,37 @@
+<article class="meadowlark-artisan-card">
+
+  {% if artisan.portrait != blank %}
+    <div class="meadowlark-artisan-card__image-wrapper">
+      {{
+        artisan.portrait
+        | image_url: width: 500
+        | image_tag:
+          alt: artisan.name,
+          class: "meadowlark-artisan-card__image",
+          loading: "lazy"
+      }}
+    </div>
+  {% endif %}
+
+  <div class="meadowlark-artisan-card__content">
+
+    <h2 class="meadowlark-artisan-card__name">
+      {{ artisan.name }}
+    </h2>
+
+    {% if artisan.short_bio != blank %}
+      <p class="meadowlark-artisan-card__bio">
+        {{ artisan.short_bio }}
+      </p>
+    {% endif %}
+
+    <a
+      href="{{ artisan.system.url }}"
+      class="button meadowlark-artisan-card__button"
+    >
+      Explore Artisan
+    </a>
+
+  </div>
+
+</article>

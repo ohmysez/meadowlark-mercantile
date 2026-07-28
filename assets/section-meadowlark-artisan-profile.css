@@ -1,0 +1,26 @@
+.meadowlark-artisan-profile {
+  padding: 60px 0;
+  justify-content: center;
+  text-align: center;
+  background-color: red;
+}
+
+.meadowlark-artisan-profile__image {
+  max-width: 600px;
+  margin: 0 auto 32px;
+}
+
+.meadowlark-artisan-profile__image img {
+  width: 100%;
+  height: auto;
+}
+
+.meadowlark-artisan-profile__name {
+  text-align: center;
+}
+
+.meadowlark-artisan-profile__bio {
+  max-width: 700px;
+  margin: 20px auto 0;
+  text-align: center;
+}

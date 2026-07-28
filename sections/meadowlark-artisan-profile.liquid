@@ -1,0 +1,29 @@
+{{ 'section-meadowlark-artisan-profile.css' | asset_url | stylesheet_tag }}
+
+<section class="meadowlark-artisan-profile">
+
+  <div class="page-width">
+
+    {% if metaobject.portrait != blank %}
+      {{
+        metaobject.portrait
+        | image_url: width: 400
+        | image_tag:
+          alt: metaobject.name,
+          loading: 'lazy'
+      }}
+    {% endif %}
+
+    <h1>
+      {{ metaobject.name }}
+    </h1>
+
+    {% if metaobject.short_bio != blank %}
+      <p>
+        {{ metaobject.short_bio }}
+      </p>
+    {% endif %}
+
+  </div>
+
+</section>

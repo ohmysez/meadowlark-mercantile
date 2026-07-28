@@ -1,0 +1,101 @@
+{{ 'section-meadowlark-featured-artisan.css' | asset_url | stylesheet_tag }}
+
+
+<section class="meadowlark-featured-artisan">
+
+  {% assign artisan = section.settings.artisan %}
+
+
+  <div class="meadowlark-featured-artisan__container">
+
+    {% if section.settings.heading != blank %}
+      <h2 class="meadowlark-featured-artisan__heading">
+        {{ section.settings.heading }}
+      </h2>
+    {% endif %}
+
+    <div class="meadowlark-featured-artisan__content">
+
+      {% if artisan.portrait != blank %}
+        <div class="meadowlark-featured-artisan__image">
+          {{
+            artisan.portrait
+            | image_url: width: 300
+            | image_tag:
+              alt: artisan.name,
+              class: "meadowlark-featured-artisan__image-img",
+              loading: 'lazy'
+          }}
+        </div>
+      {% endif %}
+
+      <div class="meadowlark-featured-artisan__text">
+
+        {% if artisan.name != blank %}
+          <h3 class="meadowlark-featured-artisan__name">
+            {{ artisan.name }}
+          </h3>
+        {% endif %}
+
+        {% if artisan.short_bio != blank %}
+          <p class="meadowlark-featured-artisan__bio">
+            {{ artisan.short_bio }}
+          </p>
+        {% endif %}
+
+      </div>
+
+    </div>
+
+      {% if section.settings.button_text != blank %}
+          <div class="meadowlark-featured-artisan__button-wrapper">
+            <a
+              href="{{ section.settings.button_link }}"
+              class="button meadowlark-featured-artisan__button"
+            >
+            {{ section.settings.button_text }}
+          </a>
+        </div>
+      {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Featured Artisan",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Featured Artisan"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Section Heading",
+      "default": "The Story Behind The Goods"
+    },
+    {
+      "type": "metaobject",
+      "id": "artisan",
+      "label": "Artisan",
+      "metaobject_type": "artisan"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button Text",
+      "default": "Meet Our Artisans"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button Link"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Featured Artisan"
+    }
+  ]
+}
+{% endschema %}

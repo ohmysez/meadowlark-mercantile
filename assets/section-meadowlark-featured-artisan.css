@@ -1,0 +1,77 @@
+.meadowlark-featured-artisan {
+  padding: 20px 20px 40px;
+}
+
+.meadowlark-featured-artisan__container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.meadowlark-featured-artisan__heading {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.meadowlark-featured-artisan__content {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.meadowlark-featured-artisan__image {
+  width: 200px;
+  height: 200px;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.meadowlark-featured-artisan__image-img {
+  width: 100%;
+  height: 100%;
+  display: block; 
+  object-fit: cover;
+}
+
+.meadowlark-featured-artisan__text {
+  padding: 20px;
+}
+
+.meadowlark-featured-artisan__name {
+  margin-bottom: 20px;
+}
+
+.meadowlark-featured-artisan__bio {
+  max-width: 550px;
+}
+
+.meadowlark-featured-artisan__button-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.meadowlark-featured-artisan__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Mobile */
+@media screen and (max-width: 749px) {
+  .meadowlark-featured-artisan {
+    padding: 40px 20px;
+  }
+
+  .meadowlark-featured-artisan__content {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .meadowlark-featured-artisan__image {
+    flex: none;
+    width: 220px;
+  }
+}

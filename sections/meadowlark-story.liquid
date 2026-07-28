@@ -3,13 +3,13 @@
 <section class="meadowlark-story {%if section.settings.image != blank %} meadowlark-story--{{ section.settings.image_placement}} {% endif %}">
     {% if section.settings.image != blank %}
             <div class="meadowlark-story__image">
-                <img
-                    src="{{ section.settings.image | image_url: width: 200 }}"
-                    width="200"
-                    height="200"
-                    class="meadowlark-story__image"
-                    loading="lazy"
-                >   
+                {{ section.settings.image 
+                | image_url: width: 400 
+                | image_tag: 
+                    class: 'meadowlark-story__image-img', 
+                    loading: 'lazy', 
+                    alt: section.settings.image.alt | escape 
+                }}
             </div>
     {% endif %}
     <div class="meadowlark-story__content">

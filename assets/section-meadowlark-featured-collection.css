@@ -1,10 +1,10 @@
 .meadowlark-featured-collection {
-  padding: 20px 20px 40px;
+  padding: 0 20px 40px;
 }
 
 .meadowlark-featured-collection__heading {
   text-align: center;
-  margin-bottom: 40px;
+  margin-bottom: 20px;
 }
 
 .meadowlark-featured-collection__container {
@@ -18,10 +18,14 @@
   gap: 20px;
 }
 
+.meadowlark-featured-collection__grid-item {
+  width: 100%;
+}
+
 .meadowlark-featured-collection__button {
   display: flex;
   width: fit-content;
-  margin: 40px auto 0;
+  margin: 20px auto 0;
   align-items: center;
   justify-content: center;
 }

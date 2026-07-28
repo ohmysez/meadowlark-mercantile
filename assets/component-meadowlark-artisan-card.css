@@ -1,0 +1,36 @@
+.meadowlark-artisan-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+
+.meadowlark-artisan-card__image-wrapper {
+  aspect-ratio: 1 / 1;
+  max-width: 300px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.meadowlark-artisan-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.meadowlark-artisan-card__content {
+  padding: 5px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.meadowlark-artisan-card__bio {
+  flex-grow: 1;
+}
+
+.meadowlark-artisan-card__button {
+  margin: 20px 0;
+}

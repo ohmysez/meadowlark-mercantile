@@ -1,25 +1,151 @@
 .meadowlark-artisan-profile {
-  padding: 60px 0;
-  justify-content: center;
+  padding: 40px;
+}
+
+
+/* Header */
+
+.meadowlark-artisan-profile__header {
   text-align: center;
-}
-
-.meadowlark-artisan-profile__image {
-  max-width: 600px;
-  margin: 0 auto 32px;
-}
-
-.meadowlark-artisan-profile__image img {
-  width: 100%;
-  height: auto;
+  margin-bottom: 30px;
 }
 
 .meadowlark-artisan-profile__name {
-  text-align: center;
+  margin: 0;
 }
 
-.meadowlark-artisan-profile__bio {
-  max-width: 700px;
-  margin: 20px auto 0;
-  text-align: center;
+.meadowlark-artisan-profile__location {
+  margin: 0;
+}
+
+
+/* Main layout */
+
+.meadowlark-artisan-profile__content {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 50px;
+  align-items: start;
+}
+
+
+/* Portrait */
+
+.meadowlark-artisan-profile__image {
+  position: sticky; 
+  top: 100px;
+  margin-top: 20px;
+}
+
+.meadowlark-artisan-profile__image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+
+/* Details column */
+
+.meadowlark-artisan-profile__details {
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* Story */
+
+.meadowlark-artisan-profile__story {
+  max-width: 800px;
+  margin: 0 auto 0 0;
+} 
+
+
+/* Fulfillment */
+
+.meadowlark-artisan-profile__fulfillment {
+  padding-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.meadowlark-artisan-profile__fulfillment-item {
+  padding: 20px;
+}
+
+
+.meadowlark-artisan-profile__fulfillment-item h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+
+.meadowlark-artisan-profile__fulfillment-item p {
+  margin: 0;
+}
+
+
+.meadowlark-artisan-profile__pickup-list {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.meadowlark-artisan-profile__pickup-list li {
+  margin-bottom: 6px;
+}
+
+
+/* Fulfillment notes */
+
+.meadowlark-artisan-profile__notes {
+  grid-column: 1 / -1;
+  font-style: italic;
+}
+
+
+/* Future collection */
+
+.meadowlark-artisan-profile__collection {
+  margin-top: 60px;
+}
+
+
+/* Mobile */
+
+@media screen and (max-width: 749px) {
+
+  .meadowlark-artisan-profile {
+    padding: 20px 0;
+  }
+
+
+  .meadowlark-artisan-profile__header {
+    margin-bottom: 10px;
+  }
+
+
+  .meadowlark-artisan-profile__content {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+
+  .meadowlark-artisan-profile__image {
+    position: static;
+  }
+
+
+  .meadowlark-artisan-profile__details {
+    gap: 10px;
+  }
+
+
+  .meadowlark-artisan-profile__fulfillment {
+    grid-template-columns: 1fr;
+    padding-top: 0px;
+    gap: 10px;
+  }
+
 }

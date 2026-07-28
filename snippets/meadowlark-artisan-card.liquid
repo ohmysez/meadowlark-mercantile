@@ -1,17 +1,23 @@
-<article class="meadowlark-artisan-card">
+<a
+  href="{{ artisan.system.url }}"
+  class="meadowlark-artisan-card"
+>
 
   {% if artisan.portrait != blank %}
     <div class="meadowlark-artisan-card__image-wrapper">
+
       {{
         artisan.portrait
-        | image_url: width: 500
+        | image_url: width: 600
         | image_tag:
           alt: artisan.name,
           class: "meadowlark-artisan-card__image",
           loading: "lazy"
       }}
+
     </div>
   {% endif %}
+
 
   <div class="meadowlark-artisan-card__content">
 
@@ -19,19 +25,13 @@
       {{ artisan.name }}
     </h2>
 
+
     {% if artisan.short_bio != blank %}
       <p class="meadowlark-artisan-card__bio">
         {{ artisan.short_bio }}
       </p>
     {% endif %}
 
-    <a
-      href="{{ artisan.system.url }}"
-      class="button meadowlark-artisan-card__button"
-    >
-      Explore Artisan
-    </a>
-
   </div>
 
-</article>
+</a>

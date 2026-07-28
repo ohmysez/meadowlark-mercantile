@@ -1,11 +1,11 @@
 {{ 'section-meadowlark-artisan-list.css' | asset_url | stylesheet_tag }}
 {{ 'component-meadowlark-artisan-card.css' | asset_url | stylesheet_tag }}
 
-<section class="meadowlark-artisan-list">
-  <div class="page-width">
+{% assign artisans = shop.metaobjects.artisan.values %}
 
-    {% assign artisans = shop.metaobjects.artisan.values %}
-
+<section class="meadowlark-artisan-list color-{{ section.settings.color_scheme }}">
+  
+  <div class="page-width meadowlark-artisan-list__container">
 
     {% if section.settings.heading != blank %}
       <h1 class="meadowlark-artisan-list__heading">
@@ -27,20 +27,32 @@
 
       </div>
 
+    {% else %}
+      <p class="meadowlark-artisan-list__empty">
+        Artisan profiles coming soon.
+      </p>
     {% endif %}
-
   </div>
+
+
 </section>
+
 
 {% schema %}
 {
   "name": "Artisan List",
   "settings": [
     {
-        "type": "text",
-        "id": "heading",
-        "label": "Heading",
-        "default": "Meet Our Artisans"
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Meet Our Artisans"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "default": "scheme-1"
     }
   ],
   "presets": [

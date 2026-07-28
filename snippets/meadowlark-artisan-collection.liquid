@@ -1,0 +1,50 @@
+<div class="meadowlark-artisan-collection">
+
+  {% assign artisan_products = collections.all.products %}
+
+  {% assign product_count = 0 %}
+
+
+  {% for product in artisan_products %}
+
+    {% if product.metafields.custom.artisan.value.system.id == artisan_profile.system.id %}
+      {% assign product_count = product_count | plus: 1 %}
+    {% endif %}
+
+  {% endfor %}
+
+
+  {% if product_count > 0 %}
+
+    <div class="meadowlark-artisan-collection__header">
+
+      <h2 class="meadowlark-artisan-collection__heading">
+        {{ artisan_profile.name }} Collection
+      </h2>
+
+    </div>
+
+
+    <div class="meadowlark-artisan-collection__grid">
+
+      {% for product in artisan_products %}
+
+        {% if product.metafields.custom.artisan.value.system.id == artisan_profile.system.id %}
+
+          {% render 'card-product',
+            card_product: product,
+            media_aspect_ratio: 'square',
+            show_secondary_image: false,
+            show_vendor: false,
+            show_rating: false
+          %}
+
+        {% endif %}
+
+      {% endfor %}
+
+    </div>
+
+  {% endif %}
+
+</div>

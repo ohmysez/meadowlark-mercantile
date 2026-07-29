@@ -1,0 +1,43 @@
+.meadowlark-artisan-collection {
+  padding: 0 20px 40px;
+}
+
+.meadowlark-artisan-collection__heading {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.meadowlark-artisan-collection__container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.meadowlark-artisan-collection__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.meadowlark-artisan-collection__grid-item {
+  width: 100%;
+}
+
+.meadowlark-artisan-collection__button {
+  display: flex;
+  width: fit-content;
+  margin: 20px auto 0;
+  align-items: center;
+  justify-content: center;
+}
+
+@media screen and (max-width: 990px) {
+  .meadowlark-artisan-collection__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (max-width: 749px) {
+  .meadowlark-artisan-collection__grid {
+    grid-template-columns: 1fr;
+  }
+}

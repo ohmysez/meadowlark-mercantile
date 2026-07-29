@@ -12,9 +12,14 @@
     "main": {
       "type": "meadowlark-artisan-profile",
       "settings": {}
+    },
+    "collection": {
+      "type": "meadowlark-artisan-collection",
+      "settings": {}
     }
   },
   "order": [
-    "main"
+    "main",
+    "collection"
   ]
 }

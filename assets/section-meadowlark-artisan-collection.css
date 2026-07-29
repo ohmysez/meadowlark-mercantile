@@ -1,15 +1,19 @@
 .meadowlark-artisan-collection {
-  padding: 0 20px 40px;
+  padding: 10px 20px;
 }
 
 .meadowlark-artisan-collection__heading {
   text-align: center;
-  margin-bottom: 20px;
+  margin-bottom: 30px;
 }
 
 .meadowlark-artisan-collection__container {
   max-width: 1200px;
   margin: 0 auto;
+}
+
+.meadowlark-artisan-collection__empty {
+  text-align: center;
 }
 
 .meadowlark-artisan-collection__grid {

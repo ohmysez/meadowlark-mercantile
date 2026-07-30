@@ -1,6 +1,6 @@
 {{ 'section-meadowlark-story.css' | asset_url | stylesheet_tag }}
 
-<section class="meadowlark-story {%if section.settings.image != blank %} meadowlark-story--{{ section.settings.image_placement}} {% endif %}">
+<section class="meadowlark-story {%if section.settings.image != blank %} meadowlark-story--{{ section.settings.image_placement}} {% endif %} color-{{ section.settings.color_scheme }}">
     {% if section.settings.image != blank %}
             <div class="meadowlark-story__image">
                 {{ section.settings.image 
@@ -64,6 +64,12 @@
             "id": "description",
             "label": "Description",
             "default": "Meadowlark Mercantile brings together thoughtfully curated goods, artisan creations, and everyday essentials from makers who believe quality matters."
+        },
+        {
+            "type": "color_scheme",
+            "id": "color_scheme",
+            "label": "Color scheme",
+            "default": "scheme-1"
         }
     ],
     "presets": [

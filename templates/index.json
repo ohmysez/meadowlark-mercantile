@@ -15,14 +15,14 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Local Hand Crafted Goods",
+            "heading": "",
             "heading_size": "h0"
           }
         },
         "button": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "Peruse Goods",
+            "button_label_1": "",
             "button_link_1": "shopify://collections/all",
             "button_style_secondary_1": true,
             "button_label_2": "",
@@ -43,7 +43,7 @@
         "desktop_content_position": "middle-center",
         "desktop_content_alignment": "center",
         "show_text_box": false,
-        "color_scheme": "scheme-1",
+        "color_scheme": "scheme-2",
         "stack_images_on_mobile": false,
         "mobile_content_alignment": "center",
         "show_text_below": false
@@ -55,7 +55,8 @@
       "settings": {
         "image_placement": "left",
         "heading": "Hand Crafted. Hand Selected.",
-        "description": "Meadowlark Mercantile brings together thoughtfully curated goods, artisan creations, and everyday essentials from makers who believe quality matters."
+        "description": "Meadowlark Mercantile brings together thoughtfully curated goods, artisan creations, and everyday essentials from makers who believe quality matters.",
+        "color_scheme": "scheme-2"
       }
     },
     "meadowlark_featured_collection_LRfYdW": {
@@ -75,7 +76,8 @@
       "settings": {
         "heading": "The Story Behind The Goods",
         "artisan": "creekside-apiary",
-        "button_text": "Meet Our Artisans"
+        "button_text": "Meet Our Artisans",
+        "button_link": ""
       }
     }
   },

@@ -88,4 +88,45 @@ Implemented theme editor controls including:
 
 ## Screenshots
 
-Coming soon
+### Homepage
+
+A clean, modern storefront designed around storytelling, artisan discovery, and curated product collections.
+
+![Homepage](screenshots/homepage.png)
+
+![Homepage Mobile](screenshots/homepage-mobile.png)
+
+---
+
+### Featured Artisan
+
+Custom Shopify section highlighting an artisan with responsive layouts and merchant-editable content.
+
+![Featured Artisan](screenshots/section_featured-artisan.png)
+
+---
+
+### Dynamic Artisan Profiles
+
+Each artisan profile is powered by Shopify Metaobjects, allowing merchants to manage artisan information separately from products while dynamically rendering profile content throughout the storefront.
+
+Features include:
+
+- Artisan portrait
+- Location
+- Short biography
+- Full brand story
+- Fulfillment information
+- Connected product collection
+
+![Artisan Profile](screenshots/section_artisan-profile.png)
+
+![Artisan Profile Mobile](screenshots/section_artisan-profile-mobile.png)
+
+---
+
+### Merchant Theme Controls
+
+Custom Online Store 2.0 schema settings allow merchants to configure sections directly from Shopify's Theme Editor without touching code.
+
+![Theme Editor](screenshots/theme-settings.png)

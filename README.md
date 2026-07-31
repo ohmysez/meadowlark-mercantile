@@ -119,9 +119,9 @@ Features include:
 - Fulfillment information
 - Connected product collection
 
-![Artisan Profile](screenshots/section_artisan-profile.png)
+![Artisan Profile](screenshots/page_artisan-profile.png)
 
-![Artisan Profile Mobile](screenshots/section_artisan-profile-mobile.png)
+![Artisan Profile Mobile](screenshots/page_artisan-profile-mobile.png)
 
 ---
 

@@ -43,6 +43,9 @@
 
 .meadowlark-artisan-card__name {
   margin: 0 0 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis; /* optional – shows … if it still overflows */
 }
 
 

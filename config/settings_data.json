@@ -147,8 +147,8 @@
         "settings": {
           "background": "#f3ebdd",
           "background_gradient": "",
-          "text": "#26372F",
-          "button": "#27e5b5",
+          "text": "#26372f",
+          "button": "#eaa42e",
           "button_label": "#26372f",
           "secondary_button_label": "#26372f",
           "shadow": "#121212"
@@ -158,18 +158,18 @@
         "settings": {
           "background": "#26372f",
           "background_gradient": "",
-          "text": "#F3EBDD",
-          "button": "#dea42a",
+          "text": "#f3ebdd",
+          "button": "#eaa42e",
           "button_label": "#26372f",
-          "secondary_button_label": "#F3EBDD",
+          "secondary_button_label": "#f3ebdd",
           "shadow": "#121212"
         }
       },
       "scheme-3": {
         "settings": {
-          "background": "#242833",
+          "background": "#78B096",
           "background_gradient": "",
-          "text": "#ffffff",
+          "text": "#F3EBDD",
           "button": "#ffffff",
           "button_label": "#000000",
           "secondary_button_label": "#ffffff",

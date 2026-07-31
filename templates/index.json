@@ -38,7 +38,7 @@
       "settings": {
         "image": "shopify://shop_images/include-decorated-animal-skull-maybe-something-like-a-deer-skull-with-antlers-with-feathers-hanging.png",
         "image_overlay_opacity": 0,
-        "image_height": "medium",
+        "image_height": "large",
         "image_behavior": "fixed",
         "desktop_content_position": "middle-center",
         "desktop_content_alignment": "center",
@@ -63,21 +63,21 @@
       "type": "meadowlark-featured-collection",
       "name": "Meadowlark Featured Collection",
       "settings": {
-        "heading": "Our Current Favorites",
+        "heading": "New Arrivals",
         "collection": "featured-collection",
         "product_limit": 4,
-        "button_text": "View All Favorites",
-        "button_link": "shopify://collections/featured-collection"
+        "button_text": "Browse Around",
+        "button_link": "shopify://collections/all"
       }
     },
     "meadowlark_featured_artisan_7A6nH9": {
       "type": "meadowlark-featured-artisan",
       "name": "Meadowlark Featured Artisan",
       "settings": {
-        "heading": "The Story Behind The Goods",
         "artisan": "creekside-apiary",
         "button_text": "Meet Our Artisans",
-        "button_link": ""
+        "button_link": "shopify://pages/artisans",
+        "color_scheme": "scheme-2"
       }
     }
   },

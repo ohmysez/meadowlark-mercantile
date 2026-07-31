@@ -8,6 +8,14 @@ Meadowlark Mercantile is a handcrafted goods storefront concept designed to show
 
 The project demonstrates Shopify theme development focused on flexible merchant management, dynamic content relationships, and reusable storefront architecture.
 
+## Highlights
+
+- Custom Shopify Online Store 2.0 theme development
+- Metaobject-powered artisan profiles
+- Dynamic artisan/product relationships
+- Merchant-editable theme sections
+- Responsive storefront architecture
+
 ## Live Demo
 
 https://meadowlark-mercantile-x24rfgqw.myshopify.com
@@ -17,11 +25,13 @@ Password: `meadowlark`
 ## Built With
 
 - Shopify Liquid
+- Shopify Theme Development
 - Shopify Online Store 2.0 architecture
 - Dawn theme foundation
 - Shopify CLI
 - JSON templates
-- CSS / BEM naming methodology
+- HTML / CSS
+- BEM naming methodology
 - Git / GitHub
 
 ## Development Approach
@@ -34,7 +44,7 @@ The theme was built using Shopify's native customization tools to allow merchant
 
 ### Artisan Profiles Powered by Shopify Metaobjects
 
-Created a dynamic artisan system using Shopify metaobjects to manage vendor storytelling content.
+Created a dynamic artisan system using Shopify metaobjects to manage artisan storytelling content.
 
 Each artisan profile includes:
 
@@ -43,7 +53,7 @@ Each artisan profile includes:
 - Short biography
 - Full brand story
 - Fulfillment information
-- Associated product collections
+- Connected product collections
 
 ### Dynamic Artisan Product Collections
 
